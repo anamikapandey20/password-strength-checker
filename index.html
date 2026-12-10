@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Security Checker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="icon">🔐</div>
+
+        <h1>Password Security Checker</h1>
+
+        <p class="subtitle">
+            Check your password strength instantly.
+        </p>
+
+        <!-- Password Input -->
+
+        <div class="password-box">
+
+            <input type="password" id="password" placeholder="Enter a sample password" autocomplete="off">
+
+            <button id="togglePassword" type="button">
+                Show
+            </button>
+
+        </div>
+
+        <!-- Strength Meter -->
+
+        <div class="strength-section">
+
+            <div class="strength-heading">
+                <span>Password Strength</span>
+                <span id="strengthText">Not checked</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="strengthBar"></div>
+            </div>
+
+        </div>
+
+        <!-- Requirements -->
+
+        <div class="requirements">
+
+            <h3>Password Requirements</h3>
+
+            <ul>
+                <li id="length">○ At least 8 characters</li>
+                <li id="uppercase">○ One uppercase letter</li>
+                <li id="lowercase">○ One lowercase letter</li>
+                <li id="number">○ One number</li>
+                <li id="special">○ One special character</li>
+            </ul>
+
+        </div>
+
+        <!-- Suggestions -->
+
+        <div class="suggestions">
+
+            <h3>Security Suggestions</h3>
+
+            <p id="suggestion">
+                Enter a sample password to see suggestions.
+            </p>
+
+        </div>
+
+        <p class="footer">
+            Cybersecurity Learning Project
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
